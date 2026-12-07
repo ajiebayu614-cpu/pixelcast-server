@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PixelCast – Aset & Jasa Desain untuk Live Streamer</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F172A;--card:#1E293B;--indigo:#312E81;--pink:#EC4899;--tx:#F8FAFC;--mut:#94A3B8;--ln:#334155;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:70px}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 'Plus Jakarta Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0 0 .5em;line-height:1.15}
+h1{font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-.02em}h2{font-size:28px}h3{font-size:18px}
+p{margin:0 0 1em;color:var(--mut);max-width:62ch}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:5;background:#0F172Aee;backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+header .wrap{display:flex;align-items:center;gap:18px;height:60px}
+.logo{font:800 20px Sora;cursor:pointer}.logo b{color:var(--pink)}
+nav{display:flex;gap:14px;flex:1;overflow-x:auto}nav a{color:var(--mut);text-decoration:none;cursor:pointer;white-space:nowrap}nav a:hover{color:var(--tx)}
+.btn{background:var(--pink);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}.btn.ghost{background:transparent;border:1px solid var(--ln);color:var(--tx)}.btn.sm{padding:6px 11px;font-size:13px}.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:18px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+section{padding:56px 0}
+.hero{display:grid;gap:36px;grid-template-columns:1.2fr 1fr;align-items:center;padding:56px 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.phone{aspect-ratio:9/16;max-height:480px;margin:auto;border-radius:26px;border:6px solid var(--indigo);background:linear-gradient(160deg,#312E81,#0F172A 60%,#831843);position:relative;overflow:hidden;width:min(100%,270px)}
+.phone .live{position:absolute;top:14px;left:14px;background:var(--pink);font:700 11px Sora;padding:3px 9px;border-radius:99px}
+.phone .face{position:absolute;right:14px;bottom:120px;width:90px;height:90px;border-radius:50%;border:3px solid var(--pink);box-shadow:0 0 22px var(--pink);background:#1E293B}
+.phone .chat{position:absolute;left:12px;bottom:14px;right:12px;display:grid;gap:6px;font-size:12px}
+.phone .chat span{background:#0F172Acc;border-radius:8px;padding:5px 9px;width:fit-content}
+.phone .alert{position:absolute;top:60px;left:50%;transform:translateX(-50%);background:var(--pink);padding:8px 14px;border-radius:10px;font:700 12px Sora;white-space:nowrap;animation:pop 3s ease-in-out infinite}
+@keyframes pop{0%,100%{transform:translateX(-50%) scale(.95)}50%{transform:translateX(-50%) scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.phone .alert{animation:none}}
+.price{font:800 30px Sora}.price small{font:400 13px 'Plus Jakarta Sans';color:var(--mut)}
+.plan.hot{border-color:var(--pink);background:linear-gradient(180deg,#312E8180,var(--card))}
+.plan ul{padding-left:18px;color:var(--mut);margin:12px 0 16px}
+.tag{font:600 11px 'Plus Jakarta Sans';padding:2px 9px;border-radius:99px;background:var(--indigo)}.tag.pro{background:var(--pink)}.tag.ok{background:#15803d}.tag.wait{background:#a16207}
+.thumb{height:130px;border-radius:10px;margin-bottom:12px;display:flex;align-items:center;justify-content:center;font:800 28px Sora;position:relative}
+.lock{position:absolute;inset:0;background:#0F172A99;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:30px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}.chips button{background:var(--card);color:var(--mut);border:1px solid var(--ln);border-radius:99px;padding:6px 14px;cursor:pointer;font:inherit}.chips button.on{background:var(--indigo);color:#fff;border-color:var(--pink)}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--ln);margin:20px 0;overflow-x:auto}.tabs button{background:none;border:0;color:var(--mut);padding:10px 14px;cursor:pointer;font:600 14px inherit;font-family:inherit;border-bottom:2px solid transparent}.tabs button.on{color:var(--tx);border-color:var(--pink)}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--ln);white-space:nowrap}th{color:var(--mut);font-weight:500}
+label{display:block;margin:12px 0 4px;color:var(--mut);font-size:13px}
+input,select,textarea{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:10px;font:inherit}
+#modal{position:fixed;inset:0;background:#020617cc;display:none;align-items:center;justify-content:center;padding:16px;z-index:20;overflow:auto}#modal.on{display:flex}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:22px;width:min(100%,420px)}
+.qr{background:#fff;padding:10px;border-radius:12px;width:210px;margin:12px auto}.qr svg{display:block;width:100%;height:auto}
+.sum{display:flex;justify-content:space-between;padding:6px 0;color:var(--mut)}.sum b{color:var(--tx)}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--indigo);border:1px solid var(--pink);padding:10px 18px;border-radius:10px;z-index:30;display:none;max-width:90vw}
+.stat{font:800 26px Sora}
+.two{display:grid;gap:18px;grid-template-columns:1fr 1fr}@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="wrap"><div class="logo" onclick="go('#depan')">Pixel<b>Cast</b></div>
+<nav id="nav"></nav><div id="who" class="row"></div></div></header>
+<main id="app" class="wrap"></main>
+<div id="modal"><div class="box" id="mbox"></div></div><div id="toast" role="status"></div>
+<script>
+/* ===== Data & penyimpanan (localStorage dibungkus try/catch) ===== */
+const K='pxc_v2',rp=n=>'Rp'+Number(n).toLocaleString('id-ID'),$=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const seed=()=>({me:null,
+users:[{id:'u1',nama:'Kreator Gratis',email:'gratis@pixelcast.id',role:'user',plan:'GRATIS',kuota:0,lisensi:null,owned:[]},
+{id:'u2',nama:'Kreator Pro',email:'pro@pixelcast.id',role:'user',plan:'PRO',kuota:2,lisensi:'PXC-2026-88A1',owned:[]},
+{id:'u3',nama:'Admin PixelCast',email:'admin@pixelcast.id',role:'admin',plan:'PRO',kuota:0,lisensi:null,owned:[]}],
+assets:[
+{id:'a1',nama:'Neon Frame Facecam',cat:'OBS Scene',desc:'Bingkai facecam neon dengan efek glow.',access:'Gratis',harga:0,c:['#EC4899','#312E81']},
+{id:'a2',nama:'Pixel Pop Alert',cat:'Sound Alert',desc:'Suara notifikasi singkat untuk follow & gift.',access:'Gratis',harga:0,c:['#38bdf8','#312E81']},
+{id:'a3',nama:'Portrait Glow Overlay',cat:'Overlay 9:16',desc:'Overlay vertikal TikTok Live dengan panel chat.',access:'Pro',harga:25000,c:['#EC4899','#7c3aed']},
+{id:'a4',nama:'Arena Scene Pack',cat:'OBS Scene',desc:'5 scene OBS: mulai, obrolan, jeda, selesai.',access:'Pro',harga:35000,c:['#f59e0b','#be185d']},
+{id:'a5',nama:'Hype Sound Pack',cat:'Sound Alert',desc:'20 sound alert bertema gaming.',access:'Pro',harga:20000,c:['#22c55e','#312E81']},
+{id:'a6',nama:'Cyber Chat 9:16',cat:'Overlay 9:16',desc:'Overlay chat bergaya cyber untuk live vertikal.',access:'Pro',harga:25000,c:['#06b6d4','#EC4899']}],
+orders:[],txs:[]});
+let db;try{db=JSON.parse(localStorage.getItem(K))}catch(e){}if(!db)db=seed();
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(db))}catch(e){}};
+const me=()=>db.users.find(u=>u.id===db.me);
+const uid=p=>p+Math.random().toString(36).slice(2,8).toUpperCase();
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',3200)}
+
+/* ===== Lapisan API =====
+ Di produksi, ganti isi fungsi ini dengan fetch ke backend Anda. Server memegang
+ SUMOPOD_API_KEY & SUMOPOD_BASE_URL (jangan pernah di browser):
+   POST /api/pay/qris      -> buat tx PENDING, panggil Sumopod buat QRIS, kembalikan {qrString, expiresAt}
+   GET  /api/pay/:id       -> cek status ke Sumopod
+   POST /api/webhook/sumopod -> verifikasi tanda tangan; jika PAID panggil markPaid()
+ Mode demo di bawah memakai data lokal. */
+const api={
+ async createQris(tx){
+  const r=await fetch('/api/pay/qris',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({order_id:tx.id,amount:tx.amount})});
+  if(!r.ok)throw new Error('Gagal membuat QRIS. Periksa server dan API key.');
+  const d=await r.json();tx.qr=d.payment_code||tx.id;tx.link=d.payment_link_url||'';tx.expiresAt=Date.now()+15*60000;return tx},
+ async getStatus(tx){try{const r=await fetch('/api/pay/'+encodeURIComponent(tx.id));return (await r.json()).status}catch(e){return tx.status}}
+};
+function markPaid(id){ // dipakai webhook PAID & tombol simulasi
+ const t=db.txs.find(x=>x.id===id);if(!t||t.status==='PAID')return;t.status='PAID';
+ const u=db.users.find(x=>x.id===t.userId);
+ if(t.type==='plan'){u.plan='PRO';u.kuota+=2;if(!u.lisensi)u.lisensi='PXC-2026-'+uid('').slice(0,4)}
+ else u.owned.push(t.ref);
+ save()}
+const unlocked=(a,u)=>a.access==='Gratis'||(u&&(u.plan==='PRO'||u.owned.includes(a.id)));
+
+/* ===== Router ===== */
+function go(h){location.hash=h;}
+let cat='Semua',tab='aset',atab='aset';
+function render(){
+ let h=location.hash||'#depan',u=me();
+ if(h==='#dashboard'&&!u)h='#masuk';if(h==='#admin'&&(!u||u.role!=='admin'))h=u?'#dashboard':'#masuk';
+ $('#nav').innerHTML=`<a onclick="go('#depan')">Beranda</a><a onclick="jump('katalog')">Katalog</a><a onclick="jump('paket')">Paket</a>`+(u?`<a onclick="go('#dashboard')">Dashboard</a>`:'')+(u&&u.role==='admin'?`<a onclick="go('#admin')">Admin</a>`:'');
+ $('#who').innerHTML=u?`<span class="tag ${u.plan==='PRO'?'pro':''}">${u.plan==='PRO'?'Pro':'Gratis'}</span><span>${esc(u.nama)}</span><button class="btn ghost sm" onclick="keluar()">Keluar</button>`:`<button class="btn ghost sm" onclick="quick()">Masuk Cepat (Mode Demo)</button><button class="btn sm" onclick="go('#masuk')">Masuk</button>`;
+ $('#app').innerHTML=h==='#masuk'?vLogin():h==='#dashboard'?vDash():h==='#admin'?vAdmin():vHome();
+}
+addEventListener('hashchange',render);
+function jump(id){if((location.hash||'#depan')!=='#depan'){go('#depan');setTimeout(()=>jump(id),60);return}document.getElementById(id)?.scrollIntoView({behavior:'smooth'})}
+function login(id){db.me=id;save();toast('Selamat datang, '+me().nama+'!');go(me().role==='admin'?'#admin':'#dashboard');render()}
+function keluar(){db.me=null;save();toast('Kamu sudah keluar.');go('#depan');render()}
+function quick(){modal(`<h3>Masuk Cepat (Mode Demo)</h3><p>Pilih akun siap pakai, tanpa kata sandi.</p><div style="display:grid;gap:10px">
+<button class="btn ghost" onclick="closeM();login('u1')">Akun Kreator Gratis</button><button class="btn ghost" onclick="closeM();login('u2')">Akun Kreator Pro</button><button class="btn ghost" onclick="closeM();login('u3')">Akun Admin</button></div><button class="btn sm" style="margin-top:14px" onclick="closeM()">Tutup</button>`)}
+function modal(h){$('#mbox').innerHTML=h;$('#modal').classList.add('on')}
+function closeM(){clearInterval(cd.t);clearInterval(showPay.p);$('#modal').classList.remove('on')}
+
+/* ===== Halaman depan ===== */
+const thumb=(a,lk)=>`<div class="thumb" style="background:linear-gradient(135deg,${a.c[0]},${a.c[1]})">${esc(a.cat.split(' ')[0])}${lk?'<div class="lock" aria-label="Terkunci">🔒</div>':''}</div>`;
+function vHome(){const u=me();
+ const list=db.assets.filter(a=>cat==='Semua'||a.cat===cat);
+ return `<div class="hero"><div><h1>Level Up Tampilan Live Stream Kamu</h1>
+ <p>PixelCast menyediakan overlay, frame facecam, dan sound alert siap unduh untuk TikTok Live, YouTube, dan OBS. Butuh tampilan yang benar-benar milikmu? Pesan desain overlay atau editing klip kustom langsung dari dashboard.</p>
+ <div class="row"><button class="btn" onclick="jump('katalog')">Lihat Katalog</button><button class="btn ghost" onclick="jump('paket')">Pilih Paket Langganan</button></div></div>
+ <div class="phone" aria-hidden="true"><span class="live">LIVE</span><div class="alert">Budi baru saja follow! 🎉</div><div class="face"></div><div class="chat"><span>sari: halo kak!</span><span>dimas: overlay-nya keren</span><span>rani: gas lanjut 🔥</span></div></div></div>
+ <section id="paket"><h2>Pilihan Paket Langganan</h2><p>Mulai gratis, upgrade kapan saja lewat QRIS.</p><div class="grid">
+ <div class="card plan"><h3>Starter</h3><div class="price">Rp0</div><ul><li>Unduh aset berlabel Gratis</li><li>Kuota jasa kustom: 0</li></ul><button class="btn ghost" onclick="${u?"go('#dashboard')":"quick()"}">${u?'Buka Dashboard':'Mulai Gratis'}</button></div>
+ <div class="card plan hot"><h3>Creator Pro</h3><div class="price">Rp45.000 <small>/ bulan</small></div><ul><li>Buka semua aset Pro</li><li>Kode Lisensi unik otomatis</li><li>2 kuota jasa desain kustom per bulan</li></ul><button class="btn" onclick="buy('plan','creator','Creator Pro (1 bulan)',45000)">Berlangganan Sekarang</button></div>
+ <div class="card plan"><h3>Demo Tester Pass</h3><div class="price">Rp1.000</div><ul><li>Fitur penuh seperti Creator Pro</li><li>Semua aset Pro + 2 kuota jasa</li><li>Untuk uji transaksi QRIS nominal kecil</li></ul><button class="btn ghost" onclick="buy('plan','demo','Demo Tester Pass',1000)">Beli Demo Pass</button></div></div></section>
+ <section id="katalog"><h2>Katalog Aset Digital</h2><div class="chips">${['Semua','Overlay 9:16','OBS Scene','Sound Alert'].map(c=>`<button class="${c===cat?'on':''}" onclick="cat='${c}';render();jump('katalog')">${c}</button>`).join('')}</div>
+ <div class="grid">${list.map(a=>{const ok=unlocked(a,u);return `<div class="card">${thumb(a,!ok&&a.access==='Pro')}<div class="row" style="justify-content:space-between"><h3 style="margin:0">${esc(a.nama)}</h3><span class="tag ${a.access==='Pro'?'pro':'ok'}">${a.access==='Pro'?'🔒 Pro':'Gratis'}</span></div><p style="margin:8px 0 12px">${esc(a.desc)}</p>
+ ${ok?`<button class="btn sm" onclick="${u?`dl('${a.id}')`:'quick()'}">${u?'Unduh':'Masuk untuk Mengunduh'}</button>`:`<div class="row"><button class="btn sm" onclick="buy('asset','${a.id}','${esc(a.nama)}',${a.harga})">Beli ${rp(a.harga)}</button><button class="btn ghost sm" onclick="jump('paket')">Buka via Pro</button></div>`}</div>`}).join('')||'<p>Belum ada aset di kategori ini.</p>'}</div></section>`}
+
+/* ===== Login ===== */
+function vLogin(){return `<section><div class="two"><div class="card"><h3>Masuk atau Daftar</h3><label>Email</label><input id="em" type="email" placeholder="kamu@email.com"><label>Kata sandi</label><input id="pw" type="password" placeholder="Minimal 6 karakter">
+<div class="row" style="margin-top:16px"><button class="btn" onclick="manual(false)">Masuk</button><button class="btn ghost" onclick="manual(true)">Daftar Akun Baru</button></div></div>
+<div class="card"><h3>Masuk Cepat (Mode Demo)</h3><p>Tanpa mengetik kata sandi.</p><div style="display:grid;gap:10px"><button class="btn ghost" onclick="login('u1')">Akun Kreator Gratis</button><button class="btn ghost" onclick="login('u2')">Akun Kreator Pro</button><button class="btn ghost" onclick="login('u3')">Akun Admin</button></div></div></div></section>`}
+function manual(daftar){const e=$('#em').value.trim().toLowerCase(),p=$('#pw').value;
+ if(!/^\S+@\S+\.\S+$/.test(e))return toast('Format email belum benar.');if(p.length<6)return toast('Kata sandi minimal 6 karakter.');
+ let u=db.users.find(x=>x.email===e);
+ if(daftar){if(u)return toast('Email sudah terdaftar. Silakan masuk.');u={id:uid('u'),nama:e.split('@')[0],email:e,role:'user',plan:'GRATIS',kuota:0,lisensi:null,owned:[]};db.users.push(u);save()}
+ else if(!u)return toast('Akun tidak ditemukan. Daftar dulu atau pakai Masuk Cepat.');
+ login(u.id)}
+
+/* ===== Checkout QRIS ===== */
+function buy(type,ref,label,amount){const u=me();if(!u){toast('Masuk dulu untuk melanjutkan pembayaran.');return quick()}
+ if(type==='asset'&&amount===0)return;
+ const tx={id:'TRX-'+uid(''),userId:u.id,type,ref,label,amount,status:'PENDING',date:new Date().toISOString()};
+ api.createQris(tx).then(t=>{db.txs.push(t);save();showPay(t.id)}).catch(e=>toast(e.message))}
+function showPay(id){const t=db.txs.find(x=>x.id===id);
+ modal(`<h3>Pembayaran QRIS</h3><div class="sum"><span>Pesanan</span><b>${esc(t.label)}</b></div><div class="sum"><span>Total</span><b>${rp(t.amount)}</b></div>
+ ${t.link?`<div style="text-align:center;margin:14px 0"><a class="btn" href="${esc(t.link)}" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Buka Halaman QRIS</a></div>`:`<div class="qr">${qrSvg(t.qr)}</div>`}<p style="text-align:center;margin:0 auto 6px">Scan dengan aplikasi bank atau e-wallet</p>
+ <div class="sum"><span>Sisa waktu bayar</span><b id="cd">--:--</b></div><div class="sum"><span>Status</span><span id="st" class="tag wait">Menunggu Pembayaran</span></div>
+ <div style="display:grid;gap:8px;margin-top:12px"><button class="btn" onclick="cek('${id}')">Cek Status Pembayaran</button><button class="btn ghost" onclick="sim('${id}')">Simulasi Bayar Berhasil (Mode Demo)</button><button class="btn ghost sm" onclick="closeM()">Tutup</button></div>`);
+ cd(t);clearInterval(showPay.p);showPay.p=setInterval(()=>cek(id,true),4000)}
+function cd(t){clearInterval(cd.t);const f=()=>{const s=Math.max(0,Math.round((t.expiresAt-Date.now())/1000)),e=$('#cd');if(!e)return clearInterval(cd.t);e.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');if(!s&&t.status==='PENDING'){t.status='EXPIRED';save();$('#st').textContent='Kedaluwarsa'}};f();cd.t=setInterval(f,1000)}
+async function cek(id,quiet){const t=db.txs.find(x=>x.id===id);const s=await api.getStatus(t);if(s==='PAID'){clearInterval(showPay.p);markPaid(id);done(t)}else if(!quiet)toast(s==='EXPIRED'?'Waktu bayar habis. Buat transaksi baru.':'Pembayaran belum diterima. Coba lagi sebentar lagi.')}
+function sim(id){markPaid(id);done(db.txs.find(x=>x.id===id))}
+function done(t){clearInterval(cd.t);const e=$('#st');e.className='tag ok';e.textContent='Berhasil';toast(t.type==='plan'?'Pembayaran berhasil! Akunmu kini Pro, +2 kuota jasa.':'Pembayaran berhasil! Aset sudah terbuka.');setTimeout(()=>{closeM();go('#dashboard');tab=t.type==='plan'?'aset':'aset';render()},1100)}
+function qrSvg(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;const n=25;let r='';
+ const fz=(x,y)=>(x<8&&y<8)||(x>=n-8&&y<8)||(x<8&&y>=n-8);
+ const fd=(x,y)=>{const a=x>=n-8?x-(n-8):x,b=y>=n-8?y-(n-8):y;if(a>6||b>6)return 0;return a==0||a==6||b==0||b==6||(a>1&&a<5&&b>1&&b<5)?1:0};
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){let on;if(fz(x,y))on=fd(x,y);else{h=(h*1664525+1013904223)>>>0;on=(h>>>28)>7}
+ if(on)r+=`<rect x="${x}" y="${y}" width="1" height="1"/>`}
+ return `<svg viewBox="0 0 ${n} ${n}" fill="#0F172A" shape-rendering="crispEdges" role="img" aria-label="Kode QRIS">${r}</svg>`}
+
+/* ===== Unduh sampel ===== */
+function dl(id){const a=db.assets.find(x=>x.id===id);fileOut('pixelcast-'+a.nama.toLowerCase().replace(/\W+/g,'-')+'.svg',a.nama,a.c)}
+function fileOut(name,title,c=['#EC4899','#312E81']){
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#g)"/><text x="540" y="960" fill="#fff" font-size="64" font-family="sans-serif" text-anchor="middle">${esc(title)}</text><text x="540" y="1040" fill="#fff" font-size="32" font-family="sans-serif" text-anchor="middle">PixelCast – file sampel</text></svg>`;
+ try{const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));l.download=name;document.body.appendChild(l);l.click();l.remove();toast('Unduhan dimulai: '+name)}catch(e){toast('Unduhan tidak tersedia di pratinjau ini.')}}
+
+/* ===== Dashboard pengguna ===== */
+const badge=s=>`<span class="tag ${s==='Selesai'||s==='PAID'?'ok':s==='Diproses'?'':'wait'}">${s==='PAID'?'Berhasil':s==='PENDING'?'Menunggu Pembayaran':s==='EXPIRED'?'Kedaluwarsa':s}</span>`;
+function vDash(){const u=me();
+ const head=`<section style="padding-bottom:0"><h2>Halo, ${esc(u.nama)}</h2><div class="grid"><div class="card"><p style="margin:0">Status Paket</p><div class="stat">${u.plan==='PRO'?'Pro':'Gratis'}</div></div><div class="card"><p style="margin:0">Sisa Kuota Jasa Kustom</p><div class="stat">${u.kuota}</div></div><div class="card"><p style="margin:0">Kode Lisensi Aktif</p><div class="stat" style="font-size:20px">${u.lisensi||'Belum ada'}</div></div></div>
+ <div class="tabs">${[['aset','Aset Digital Saya'],['jasa','Jasa Desain Kustom'],['trx','Riwayat Transaksi']].map(([k,l])=>`<button class="${tab===k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('')}</div>`;
+ let body='';
+ if(tab==='aset'){const l=db.assets.filter(a=>unlocked(a,u));body=`<div class="grid">${l.map(a=>`<div class="card">${thumb(a,0)}<h3>${esc(a.nama)}</h3><p style="margin-bottom:10px">${esc(a.cat)}</p><button class="btn sm" onclick="dl('${a.id}')">Download</button></div>`).join('')}</div>`+(u.plan!=='PRO'?`<p style="margin-top:18px">Aset Pro masih terkunci. <a href="#depan" onclick="setTimeout(()=>jump('paket'),80)" style="color:var(--pink)">Upgrade ke Creator Pro</a> untuk membukanya.</p>`:'')}
+ if(tab==='jasa'){const o=db.orders.filter(x=>x.userId===u.id);body=`<div class="card"><h3>Pesan Jasa Desain</h3><label>Layanan</label><select id="sv"><option>Custom Stream Overlay</option><option>Editing Klip Pendek</option></select><label>Catatan tema & warna</label><textarea id="nt" rows="3" placeholder="Contoh: tema cyberpunk, dominan pink dan biru"></textarea><label>Link referensi</label><input id="rf" placeholder="https://"><div style="margin-top:14px"><button class="btn" onclick="pesan()">Kirim Pesanan (pakai 1 kuota)</button></div></div>
+ <h3 style="margin-top:24px">Riwayat Pesanan</h3><div class="card tw"><table><tr><th>ID</th><th>Layanan</th><th>Status</th><th>Hasil</th></tr>${o.map(x=>`<tr><td>${x.id}</td><td>${x.service}</td><td>${badge(x.status)}</td><td>${x.status==='Selesai'?`<button class="btn sm" onclick="hasil('${x.id}')">Unduh Hasil</button>`:'-'}</td></tr>`).join('')||'<tr><td colspan=4>Belum ada pesanan. Isi form di atas untuk memulai.</td></tr>'}</table></div>`}
+ if(tab==='trx'){const t=db.txs.filter(x=>x.userId===u.id).reverse();body=`<div class="card tw"><table><tr><th>ID</th><th>Pesanan</th><th>Nominal</th><th>Status</th><th></th></tr>${t.map(x=>`<tr><td>${x.id}</td><td>${esc(x.label)}</td><td>${rp(x.amount)}</td><td>${badge(x.status)}</td><td>${x.status==='PENDING'?`<button class="btn sm" onclick="showPay('${x.id}')">Lanjut Bayar</button>`:''}</td></tr>`).join('')||'<tr><td colspan=5>Belum ada transaksi.</td></tr>'}</table></div>`}
+ return head+body+'</section>'}
+function pesan(){const u=me();if(u.kuota<1){toast('Kuota jasa habis. Upgrade ke Creator Pro untuk mendapat 2 kuota per bulan.');return setTimeout(()=>{go('#depan');setTimeout(()=>jump('paket'),80)},900)}
+ if(!$('#nt').value.trim())return toast('Isi catatan tema & warna dulu.');
+ u.kuota--;db.orders.push({id:uid('JS-'),userId:u.id,service:$('#sv').value,note:$('#nt').value.trim(),ref:$('#rf').value.trim(),status:'Menunggu',result:'',date:new Date().toISOString()});save();toast('Pesanan terkirim. Sisa kuota: '+u.kuota);render()}
+function hasil(id){const o=db.orders.find(x=>x.id===id);if(/^https?:\/\//.test(o.result))window.open(o.result,'_blank');else fileOut('hasil-'+id+'.svg',o.service)}
+
+/* ===== Dashboard admin ===== */
+function vAdmin(){let b='';
+ if(atab==='aset')b=`<div class="two"><div class="card"><h3>Tambah Aset Baru</h3><label>Nama</label><input id="an"><label>Kategori</label><select id="ac"><option>Overlay 9:16</option><option>OBS Scene</option><option>Sound Alert</option></select><label>Deskripsi</label><textarea id="ad" rows="2"></textarea><label>Akses</label><select id="aa"><option>Gratis</option><option>Pro</option></select><label>Harga (Rp)</label><input id="ah" type="number" min="0" value="0"><div style="margin-top:14px"><button class="btn" onclick="tambah()">Simpan Aset</button></div></div>
+ <div class="card tw"><h3>Daftar Aset</h3><table>${db.assets.map(a=>`<tr><td>${esc(a.nama)}</td><td>${a.access}</td><td>${rp(a.harga)}</td><td><button class="btn ghost sm" onclick="ubah('${a.id}')">Edit</button> <button class="btn ghost sm" onclick="hapus('${a.id}')">Hapus</button></td></tr>`).join('')}</table></div></div>`;
+ if(atab==='jasa')b=`<div class="card tw"><table><tr><th>ID</th><th>Pemesan</th><th>Layanan</th><th>Catatan</th><th>Status</th><th>Link hasil</th><th></th></tr>${db.orders.map(o=>`<tr><td>${o.id}</td><td>${esc(db.users.find(u=>u.id===o.userId)?.nama)}</td><td>${o.service}</td><td title="${esc(o.ref)}">${esc(o.note.slice(0,30))}</td><td><select id="s${o.id}">${['Menunggu','Diproses','Selesai'].map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select></td><td><input id="r${o.id}" value="${esc(o.result)}" placeholder="https://..." style="min-width:170px"></td><td><button class="btn sm" onclick="upd('${o.id}')">Simpan</button></td></tr>`).join('')||'<tr><td colspan=7>Belum ada pesanan jasa masuk.</td></tr>'}</table></div>`;
+ if(atab==='trx')b=`<div class="card tw"><table><tr><th>ID</th><th>Pengguna</th><th>Pesanan</th><th>Nominal</th><th>Status</th></tr>${[...db.txs].reverse().map(x=>`<tr><td>${x.id}</td><td>${esc(db.users.find(u=>u.id===x.userId)?.nama)}</td><td>${esc(x.label)}</td><td>${rp(x.amount)}</td><td>${badge(x.status)}</td></tr>`).join('')||'<tr><td colspan=5>Belum ada transaksi masuk.</td></tr>'}</table></div>`;
+ return `<section><h2>Dashboard Admin</h2><div class="tabs">${[['aset','Kelola Aset'],['jasa','Kelola Pesanan Jasa'],['trx','Monitoring Transaksi QRIS']].map(([k,l])=>`<button class="${atab===k?'on':''}" onclick="atab='${k}';render()">${l}</button>`).join('')}</div>${b}</section>`}
+function tambah(){const n=$('#an').value.trim();if(!n)return toast('Nama aset wajib diisi.');const g=[['#EC4899','#312E81'],['#06b6d4','#7c3aed'],['#f59e0b','#be185d']];
+ db.assets.push({id:uid('a'),nama:n,cat:$('#ac').value,desc:$('#ad').value,access:$('#aa').value,harga:+$('#ah').value||0,c:g[db.assets.length%3]});save();toast('Aset ditambahkan.');render()}
+function ubah(id){const a=db.assets.find(x=>x.id===id),n=prompt('Nama aset:',a.nama);if(n===null)return;const h=prompt('Harga (Rp):',a.harga);a.nama=n||a.nama;a.harga=+h||0;save();toast('Aset diperbarui.');render()}
+function hapus(id){if(!confirm('Hapus aset ini?'))return;db.assets=db.assets.filter(a=>a.id!==id);save();toast('Aset dihapus.');render()}
+function upd(id){const o=db.orders.find(x=>x.id===id);o.status=$('#s'+id).value;o.result=$('#r'+id).value.trim();save();toast('Pesanan '+id+' kini '+o.status+'.');render()}
+render();
+</script></body></html>
